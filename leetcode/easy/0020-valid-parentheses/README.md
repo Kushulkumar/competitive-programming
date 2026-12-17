@@ -14,8 +14,6 @@ An input string is valid if:
 
  
 
-Original
-Python
  **Example 1:** 
 
  **Input:** s = "()"
@@ -56,9 +54,9 @@ Python
 ## Solution
 
 **Language:** Python  
-**Runtime:** 3 ms (beats 60.61%)  
-**Memory:** 12.3 MB (beats 35.00%)  
-**Submitted:** 2026-12-16T18:03:41.704Z  
+**Runtime:** 4 ms (beats 34.63%)  
+**Memory:** 12.2 MB (beats 61.59%)  
+**Submitted:** 2026-12-17T03:54:38.760Z  
 
 ```py
 class Solution(object):
