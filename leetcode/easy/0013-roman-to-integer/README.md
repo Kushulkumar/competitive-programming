@@ -69,9 +69,9 @@ Explanation: M = 1000, CM = 900, XC = 90 and IV = 4.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 12 ms (beats 59.99%)  
-**Memory:** 12.2 MB (beats 46.33%)  
-**Submitted:** 2026-12-22T10:38:26.623Z  
+**Runtime:** 10 ms (beats 79.18%)  
+**Memory:** 12 MB (beats 75.53%)  
+**Submitted:** 2026-12-22T14:59:04.580Z  
 
 ```py
 class Solution(object):
